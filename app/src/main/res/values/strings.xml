@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Entrenamientos</string>
+    <string name="volver">VOLVER</string>
+    <string name="action_add_entrenamiento">Añadir Entrenamiento</string>
+    <string name="nuevo_entrenamiento">Nuevo Entrenamiento</string>
+    <string name="nombre_entrenamiento">Nombre del entrenamiento</string>
+    <string name="descripcion_entrenamiento">Descripción del entrenamiento</string>
+    <string name="guardar">Guardar</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="seleccionar_imagen">Seleccionar imagen</string>
+    <string name="cambiar_imagen">Pulsa en la imagen para cambiarla</string>
+</resources>
